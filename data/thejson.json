@@ -1,0 +1,55 @@
+[
+  {
+
+    "name": "Emberfox",
+    "type": "fire",
+    "rarity": 1,
+    "value": 2
+  },
+  {
+    "name": "Blazehorn",
+    "type": "fire",
+    "rarity": 3,
+    "value": 40
+  },
+  {
+
+    "name": "Tidepup",
+    "type": "water",
+    "rarity": 1,
+    "value": 3
+
+  },
+  {
+
+    "name": "Coralynx",
+    "type": "water",
+    "rarity": 2,
+    "value": 12
+  },
+  {
+    "name": "Sproutle",
+    "type": "grass",
+    "rarity": 1,
+    "value": 1
+  },
+  {
+    "name": "Thornback",
+    "type": "water",
+    "rarity": 2,
+    "value": 10
+  },
+  {
+    "name": "Voltmouse",
+    "type": "electric",
+    "rarity": 1,
+    "value": 4
+  },
+  {
+    "name": "Stormwing",
+    "type": "electric",
+    "rarity": 3,
+    "value": 50
+  }
+
+]
