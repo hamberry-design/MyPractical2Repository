@@ -20,7 +20,7 @@ const pokemon = [
     { name: "Tidepup", type: "water", rarity: 1, value: 3 },
     { name: "Coralynx", type: "water", rarity: 2, value: 12 },
     { name: "Sproutle", type: "grass", rarity: 1, value: 1 },
-    { name: "Thronback", type: "grass", rarity: 2, value: 10},
+    { name: "Thornback", type: "grass", rarity: 2, value: 10},
     { name: "Voltmouse", type: "electric", rarity: 1, value: 4 },
     { name: "Stormwing", type: "electric", rarity: 3, value: 50 },
 
@@ -72,11 +72,19 @@ packopen.addEventListener("click", (event) => {
     let random = pokemon.sort(() => 0.5 - Math.random())[0];
     console.log(random);
 
-    const displaystring = `Name: ${random.name} | Type ${random.type} | Rarity ${random.rarity} | Value $${random.value}`;
+    const displaystring = `Name: ${random.name} | Type: ${random.type} | Rarity: ${random.rarity} | Value: $${random.value}`;
 
     document.getElementById("binderdisplay").innerHTML = displaystring;
-
+    
 })
+
+let clearbinder = document.getElementById("clearbinder");
+
+clearbinder.addEventListener("click", () => {
+    document.getElementById("binderdisplay").value = "";
+})
+
+
 
 
 
